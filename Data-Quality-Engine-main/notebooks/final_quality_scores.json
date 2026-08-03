@@ -1,0 +1,58 @@
+{
+  "Booked Orders.xlsx": {
+    "file": "Booked Orders.xlsx",
+    "final_quality_score": 96.47,
+    "dimension_scores": {
+      "completeness": 100.0,
+      "validity": 86.96,
+      "type_reliability": 100.0,
+      "consistency": 99.98,
+      "uniqueness": 100.0,
+      "schema_quality": 100,
+      "outlier_risk": 86.86,
+      "freshness": 94.75
+    },
+    "privacy_risk": {
+      "pii_column_count": 3,
+      "pii_columns": [
+        "Name",
+        "Name.1",
+        "Name.2"
+      ],
+      "risk_level": "high"
+    }
+  },
+  "Supplier List.xlsx": {
+    "file": "Supplier List.xlsx",
+    "final_quality_score": 88.01,
+    "dimension_scores": {
+      "completeness": 71.58,
+      "validity": 76.29,
+      "type_reliability": 100.0,
+      "consistency": 99.66,
+      "uniqueness": 100.0,
+      "schema_quality": 100,
+      "outlier_risk": 76.86,
+      "freshness": 92.87
+    },
+    "privacy_risk": {
+      "pii_column_count": 13,
+      "pii_columns": [
+        "Name",
+        "MainAddress",
+        "Address Description",
+        "Address Line 1",
+        "Address Line 2",
+        "Address Line 3",
+        "Landline",
+        "Mobile",
+        "Generic Email",
+        "POs",
+        "Remittances",
+        "Invoices/Credits",
+        "Statements"
+      ],
+      "risk_level": "high"
+    }
+  }
+}
